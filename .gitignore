@@ -1,0 +1,11 @@
+# 환경변수 및 API 키 (절대 커밋 금지)
+.env
+
+# 실행 결과물 폴더
+results/
+
+# Python 캐시 파일 및 가상환경
+__pycache__/
+*.pyc
+.venv/
+venv/
