@@ -37,6 +37,12 @@ Python 응용:API 활용 국내 여행지 추천 프로그램 개발
 
     pip install -r requirements.txt
 
+*google-generativeai: Google Gemini AI와 통신하여 여행지 추천 및 마크다운 리포트를 생성하는 도구*
+
+*requests: 카카오 지도 서버에 인터넷 요청을 보내 맛집 정보를 받아오는 도구*
+
+*python-dotenv: .env 파일에 적어둔 보안 API 키를 안전하게 읽어오는 도구*
+
 VS Cods 터미널에 입력하여 라이브러리 설치
 
 **2. 명령어 실행**
